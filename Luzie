@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine Proposal</title>
+    <style>
+        body {
+            background: #ffdde1;
+            font-family: "Arial", sans-serif;
+            text-align: center;
+            padding-top: 10%;
+            color: #b30059;
+        }
+        h1 {
+            font-size: 50px;
+            margin-bottom: 30px;
+        }
+        .button {
+            font-size: 24px;
+            padding: 10px 20px;
+            background: #ff79a8;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .button:hover {
+            background: #ff4c7d;
+        }
+    </style>
+</head>
+<body>
+    <h1>Luzie,<br>do you wanna be my Valentine?</h1>
+    <button class="button" onclick="alert('💖 Yes! 💖')">Yes</button>
+</body>
+</html>
